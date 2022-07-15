@@ -1,9 +1,9 @@
-Welcome to the HarvardCS50 wiki!
+# Welcome to the HarvardCS50 wiki!
 
-WEEK 0
-Scratch Programming
+## WEEK 0
+## Scratch Programming
 
-July 15, 2022
+### July 15, 2022
 Created Scroll environment.
 Three components required.
 * Backdrop (sky + moon) 
