@@ -14,3 +14,4 @@ Used Inscape to edit SVG file to create the different layers.  Watch out for:
 * Ensure that background is completely removed for mid ground and foreground images.
 
 Created simple run mechanic for Hero Sprite.
+Created smooth jump mechanic using on
